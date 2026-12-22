@@ -37,6 +37,7 @@
 
     // Recommended Options
     "strict": true,
+    "noImplicitAny": true, // report an error when it cannot infer a type and would otherwise implicitly assign the any type to a variable, parameter, or other declaration.
     "jsx": "react-jsx",
     "verbatimModuleSyntax": true,
     "isolatedModules": true,

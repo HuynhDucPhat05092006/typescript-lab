@@ -55,3 +55,8 @@ TypeScript
     never
     enum 
     tuple 
+
+should avoid using the any type as much as possible
+parameter with any type in function declaration 
+    "noImplicitAny": false, // no reports
+    "noImplicitAny": true,  // reports
