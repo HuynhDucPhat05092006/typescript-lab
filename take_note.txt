@@ -20,3 +20,10 @@ Drawbacks
     Discipline in coding
 
 tsc your_first_typescript_program.ts -> your_first_typescript_program.js
+
+tsc --init -> tsconfig.json
+rootDir
+outDir
+removeComments = true 
+noEmitOnError = true 
+tsc 
