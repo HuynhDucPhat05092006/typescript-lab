@@ -1,0 +1,20 @@
+WHAT YOU SHOULD KNOW
+JavaScript
+    Variables
+    Arrays
+    Objects
+    Functions
+    Arrow Functions
+    Destructuring
+
+Benefits
+    Static Typing
+        Static Typing (TypeScript) = data types are checked before the program runs (compile time), helping catch type errors early
+        Dynamic Typing (JavaScript) = data types checked while the program runs (runtime), allowing variables to hold different types of values 
+    Code completion
+    Refactoring
+    Shorthand notations
+
+Drawbacks
+    Compilation
+    Discipline in coding
