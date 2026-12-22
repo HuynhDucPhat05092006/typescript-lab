@@ -22,8 +22,13 @@ Drawbacks
 tsc your_first_typescript_program.ts -> your_first_typescript_program.js
 
 tsc --init -> tsconfig.json
-rootDir
-outDir
-removeComments = true 
-noEmitOnError = true 
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "removeComments": true,
+    "noEmitOnError": true,
 tsc 
+
+breakpoint
+debug panel -> create a launch.json file -> Node.js -> launch.json 
+    "preLaunchTask": "tsc: build - tsconfig.json",
+run -> step over (see variables)
