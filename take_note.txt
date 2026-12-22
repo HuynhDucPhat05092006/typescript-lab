@@ -18,3 +18,5 @@ Benefits
 Drawbacks
     Compilation
     Discipline in coding
+
+tsc your_first_typescript_program.ts -> your_first_typescript_program.js
