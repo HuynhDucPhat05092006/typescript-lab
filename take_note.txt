@@ -32,3 +32,26 @@ breakpoint
 debug panel -> create a launch.json file -> Node.js -> launch.json 
     "preLaunchTask": "tsc: build - tsconfig.json",
 run -> step over (see variables)
+
+Fundamentals
+YOU'LL LEARN
+    The any type 
+    Arrays 
+    Tuples
+    Enums
+    Functions
+    Objects
+
+JavaScript 
+    number
+    string
+    boolean
+    null
+    undefined
+    object
+TypeScript 
+    any 
+    unknown
+    never
+    enum 
+    tuple 
